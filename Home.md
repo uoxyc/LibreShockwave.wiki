@@ -1,7 +1,14 @@
 [Welcome to the LibreShockwave wiki!](https://github.com/uoxyc/LibreShockwave/wiki/Home/)
 
 
-#lokalt:  G:\EXTENSIONS_L_ATOM\emo_macromedia_shockwave
+# lokalt:  G:\EXTENSIONS_L_ATOM\emo_macromedia_shockwave
+
+# lokalt:  E:\WEBB_OFFLINE\virtual-oscilloscope
+
+
+
+<img width="611" height="383" alt="image" src="https://github.com/user-attachments/assets/d31279d6-3303-4d08-a973-27ad6f789823" />
+
 
 
 https://uoxyc.github.io/LibreShockwave/web/index.html
