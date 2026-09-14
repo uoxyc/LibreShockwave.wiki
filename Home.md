@@ -4,6 +4,27 @@
 #lokalt:  G:\EXTENSIONS_L_ATOM\emo_macromedia_shockwave
 
 
+https://uoxyc.github.io/LibreShockwave/web/index.html
+
+
+<img width="691" height="413" alt="image" src="https://github.com/user-attachments/assets/b22fdcc0-ca9b-4350-bd2a-d8ec507d6409" />
+
+
+
+https://uoxyc.github.io/LibreShockwave/web/test-harness.html
+
+<img width="874" height="403" alt="image" src="https://github.com/user-attachments/assets/3dce0e5e-d6a1-4466-b4af-014e372ab3d8" />
+
+
+
+https://uoxyc.github.io/LibreShockwave/debugger/debug-harness.html
+
+
+<img width="956" height="412" alt="image" src="https://github.com/user-attachments/assets/c2c5c212-2eb4-4695-ac1a-2e2c19478769" />
+
+
+
+
 # LibreShockwave
 
 [![Website](https://img.shields.io/badge/Website-libreshockwave.net-orange?logo=googlechrome&logoColor=white)](https://libreshockwave.net)
